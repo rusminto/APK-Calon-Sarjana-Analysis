@@ -1,0 +1,3 @@
+rootProject.name = 'Hard Mauve Quill Dale'
+
+include 'app'

@@ -33,10 +33,9 @@ i already put the exported jadx to jadx_source directory.
 
 codex (chatgpt 5.5) said that :
 
-```
-The most likely explanation is that the developer reused the existing Hadits package name and signing identity to push a completely different app as an update.
+
+> The most likely explanation is that the developer reused the existing Hadits package name and signing identity to push a completely different app as an update.
 This lets Android/Google Play treat it as an update to the old app rather than a new installation. From the user's perspective, a Hadits app can suddenly appear as `Hard Mauve Quill Dale`.
 That is deceptive or at least poor release practice, but the APK set reviewed here does not show malware behavior.
-```
 
 for full analysis result you can read analysis_result.md.
